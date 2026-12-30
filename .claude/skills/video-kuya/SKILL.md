@@ -5,48 +5,50 @@ description: Fa uno short di Kuya (storia vera in inglese con gli omini 3D in Bl
 
 # Short di Kuya
 
-## Esempi da guardare prima (Motore-3D, cartella `scene/`)
-| Video | Ramo | Cosa insegna |
-|---|---|---|
-| She Survived The Titanic (70 s) | `short-violet` | storia vera: una frase = una scena, personaggi e navi fatti apposta, telefonata finale |
-| This Calm Water Can Kill You (39 s) | `short-corrente` | Kuya spiega sbagliando, granchio come spalla, vista dall'alto per far capire |
-| How Many Times I'll See You Again (56 s) | `short-numeri` | emozione, un'idea visiva sola (il numero), musica che segue la storia |
+Il kit e la guida ai comandi stanno in Motore-3D: `kuya/LEGGIMI.md` (leggilo tutto) e l'esempio completo `kuya/video/ada`.
+Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 
-I sorgenti completi, montaggio compreso, sono in `kuya/kuya-archivio.bundle` tra i file del progetto (`git clone -b short-bugie` di quel file), cartella `scene/numeri`.
-
-## Kuya
-Capelli blu a punte, felpa bianca e arancione. "I'm Kuya. I make the mistakes, so you don't have to."
-Puo' essere protagonista, narratore o non comparire: nelle storie di persone vere il protagonista e' la persona vera.
+## Cosa vuole Gio
+- Storie vere di persone. "Si capisca meglio", "puo' andare piu' veloce".
+- Ogni video diverso: persona, luogo, colori, musica e regia nati da quella storia. Il kit e' un attrezzo, non uno stampo.
+- Il personaggio Kuya (capelli blu) nelle storie vere non compare: il protagonista e' la persona vera.
 
 ## Copione
-- Prima frase = il fatto piu' incredibile, detta entro 2 secondi ("Doctors said this girl would die."). Niente saluti prima.
-- Frasi corte da parlato, 3-12 parole. Ogni frase deve potersi VEDERE: se non si vede, si cambia o si toglie.
-- Fatto -> conseguenza -> peggio -> svolta -> finale che ripaga l'inizio. Un dettaglio vero e strano vale piu' di tre date.
-- 40-70 secondi. Si capisce anche senza audio.
-- Morti e tragedie con rispetto: niente battute sulle vittime.
+- 90-125 parole, 40-52 secondi. 20-24 frasi corte da parlato.
+- Prima frase = il fatto piu' forte, entro 2 secondi, e si VEDE ("This mom is terrified of polar bears" + un orso che si alza dietro di lei).
+- **Una frase, un'azione, ben visibile.** Se non si vede si cambia o si toglie. Si mostra la causa, non solo il risultato.
+- Una persona, un fatto, una svolta. Non tutta la vita. Un oggetto riconoscibile che torna alla fine (le scarpine di Ada).
+- Perche' -> guaio -> peggio -> cosa si inventa -> finale che ripaga. Deve capirsi senza audio.
+- Morti e tragedie con rispetto, senza sangue.
 
-## Come si costruisce
-1. **Voce** (`vo.py`): Kokoro in locale, gratis. Misura la durata vera di ogni frase, poi si fissano i tempi in `story.py`
-   (`AT` = inizio frasi, `SHOTS` = tagli, `DUR`).
-2. **Scene** (`story.py` + `chars.py`, `sets.py`, `lib.py`): si parte da una cartella esistente e si riscrive la storia. Personaggi e luoghi della storia si
-   fanno apposta. Inquadratura nuova ogni 1,5-3 s, sempre qualcosa che si muove, dal fotogramma 0.
-3. **Prova veloce** nella sessione (`shoot.sh`): fotogrammi piccoli di ogni scena. Si correggono qui, non sul PC.
-4. **Facce e audio**: `prefaces.py` disegna tutte le facce prima del render; `audio.py` fa musica ed effetti (piu' libreria `suoni/`) e crea `mix.wav`.
-5. **Render sul PC**: ramo nuovo in Motore-3D con `scene/<nome>/` e un workflow come `short-corrente.yml`. Il push lo fa partire;
-   il video grezzo arriva nel ramo `video-<numero>`, cartella `consegna/`.
-6. **Montaggio** nella sessione (`subs.py`, `post.py`, `cover.py`, `finish.sh`): sottotitoli parola per parola, colore, effetti, copertina. Il video dal PC e'
-   GREZZO: non si pubblica mai quello. mp4 e jpg finiti vanno in un ramo di Motore-3D e da li' nella scheda di `coda/`.
+## Scene
+- Personaggi grandi, inquadrature vicine: si guarda dal telefono. Taglio ogni 1,5-3 s, qualcosa si muove dal fotogramma 0.
+- Protagonista con un colore forte e sempre quello (parka rosso). Cielo o fondo in contrasto con chi parla.
+- Chi, dove, quando in scritta (`LABELS`) a ogni cambio.
+- Sottotitoli a 1400 px di altezza: niente di importante sotto.
+- Musica che segue la storia: tensione, vuoto, respiro; una melodia dell'oggetto che torna nel finale. Silenzio breve prima dei colpi.
 
-## Tempi del render (misurati il 29-30/12)
-Circa 2,5-3,5 secondi a fotogramma, a 50 fps: "Titanic" (70 s) 3 ore e 26 minuti. Meta' del tempo e' preparare la scena, non disegnarla.
-Il PC fa un lavoro alla volta e lo usa anche Storytime. Quindi: video vicini ai 45 s, un push solo quando la prova e' giusta, mai due render inutili.
+## Ordine del lavoro (circa 3 ore, di cui 1 e un quarto di render)
+1. `prepara.sh` in sottofondo mentre cerchi la storia e controlli i fatti.
+2. `nuovo.sh <nome>`, copione, voce. Ascolta i tempi: somma e pause.
+3. `story.py`: 18-24 scene. Persone nuove in `WHO`, luoghi e oggetti nuovi in `gente.py` e `posti.py`.
+4. `prova.sh`: 2-3 fogli di provini con almeno 2 momenti per scena; correggi finche' ogni scena si legge da piccola.
+5. Copertina, audio, `prefaces.py`, push: parte il render. Intanto sottotitoli e scheda.
+6. Montaggio, `verifica.py`, guarda `/tmp/verifica.jpg` e i fotogrammi a 0, 0,5, 1, 2 e 3 secondi. Poi si pubblica.
+Tetto: 5 fogli di prova, 1 render (un secondo solo se c'e' un errore vero).
 
-## Controllo prima di uscire
-- 24 fotogrammi in fila: niente corpi tagliati, oggetti dentro altri, facce coperte, scene vuote; soggetto leggibile in piccolo.
-- 0 / 0,5 / 1 / 2 / 3 secondi: devono essere diversi tra loro.
-- Trascrizione dell'audio finito uguale al copione. Sottotitoli giusti e dentro lo schermo.
-- Ogni fatto del copione ha la sua fonte nella scheda.
-- Copertina: un soggetto grande, 2-4 parole enormi, si capisce da piccola.
+## Errori gia' visti
+- Orsi bianchi su neve bianca: cielo storm o eve. Oggetto portato in mano davanti alla faccia: abbassarlo o rimpicciolirlo.
+- `lid` a meta' = faccia arrabbiata. Sbuffi e fumo troppo grandi coprono il viso.
+- Chi cammina davanti alla camera copre gli altri: metterlo di lato e piu' indietro.
+
+## Titolo, descrizione, copertina
+- Titolo: la situazione, max 60 caratteri, senza svelare il finale. Descrizione: 2 righe, le fonti, 3-5 hashtag.
+- Copertina: soggetto grande, 2-4 parole enormi, etichetta TRUE STORY.
+
+## Storie gia' fatte o da non fare
+Fatte: Violet Jessop (Titanic), Ada Blackjack. Troppo viste: Juliane Koepcke, Harrison Okene, "She survived the Titanic".
+Pronta da scrivere: Poon Lim, 133 giorni su una zattera (fatti da ricontrollare in `kuya-sorgenti`, FONTI.md).
 
 ## Cosa ha funzionato
 (da riempire con le views vere)
