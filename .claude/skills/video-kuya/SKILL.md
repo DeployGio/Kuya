@@ -21,6 +21,11 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 - Perche' -> guaio -> peggio -> cosa si inventa -> finale che ripaga. Deve capirsi senza audio.
 - Morti e tragedie con rispetto, senza sangue.
 
+## Grafica e dinamica (Gio 31/12: "usa piu' skill per rendere meglio i video graficamente", "falli piu' dinamici")
+- Prima delle scene leggi in Motore-3D `.claude/skills/regia-video` (SKILL.md, reference/regia.md, inquadrature.md, effetti.md) e `kuya/LEGGIMI.md`, parte "Grafica e movimento". Regia intensita' 2-3.
+- Scrivi prima la lista delle inquadrature: per ogni frase piano, angolo, movimento di camera, effetto, cosa fa il personaggio. Mai due uguali di fila, mai camera ferma, mai fondo vuoto.
+- Ogni luogo nuovo con cielo, lontano, personaggio e vicino, ombre a terra e qualcosa che si muove dietro (neve, nuvole, onde, foglie, gente).
+
 ## Scene
 - Personaggi grandi, inquadrature vicine: si guarda dal telefono. Taglio ogni 1,5-3 s, qualcosa si muove dal fotogramma 0.
 - Protagonista con un colore forte e sempre quello (parka rosso). Cielo o fondo in contrasto con chi parla.
@@ -33,7 +38,7 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 1. `prepara.sh` in sottofondo mentre cerchi la storia e controlli i fatti.
 2. `nuovo.sh <nome>`, copione, voce. Ascolta i tempi: somma e pause.
 3. `story.py`: 18-24 scene. Persone nuove in `WHO`, luoghi e oggetti nuovi in `gente.py` e `posti.py`.
-4. `prova.sh`: 2-3 fogli di provini con almeno 2 momenti per scena; correggi finche' ogni scena si legge da piccola.
+4. `prova.sh`: 2-3 fogli di provini con inizio, meta' e fine di ogni scena (la camera si muove: il soggetto deve restare intero); correggi finche' ogni scena si legge da piccola.
 5. Copertina, audio, `prefaces.py`, push: parte il render. Intanto sottotitoli e scheda.
 6. Montaggio, `verifica.py`, guarda `/tmp/verifica.jpg` e i fotogrammi a 0, 0,5, 1, 2 e 3 secondi. Poi si pubblica.
 Tetto: 5 fogli di prova, 1 render (un secondo solo se c'e' un errore vero).
