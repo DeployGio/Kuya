@@ -147,6 +147,21 @@ def pubblica(canale: str, asset: str, testo: str, quando: str | None = None, cop
     return d["post"]["id"]
 
 
+def stato(post: str, giri: int = 12) -> str:
+    """Aspetta fino a 4 minuti che Buffer dica com'e' andata: sent, error... Non ferma mai la pubblicazione."""
+    st = "sconosciuto"
+    try:
+        for _ in range(giri):
+            p = _gql("query { post(input: {id: %s}) { status externalLink error { message } } }" % json.dumps(post))["post"]
+            st = f"{p['status']} {p.get('externalLink') or ''} {(p.get('error') or {}).get('message') or ''}".strip()
+            if p["status"] in ("sent", "error"):
+                break
+            time.sleep(20)
+    except Exception as e:  # noqa: BLE001
+        st = f"non leggibile ({e})"
+    return st
+
+
 def manda(video: Path, titolo: str, tag: list[str], when=None, copertina: Path | None = None) -> str | None:
     """Manda il video a TikTok, subito o all'ora `when`. Ritorna l'id del post, None se TikTok e' spento."""
     voluto = str(config().get("tiktok_buffer_canale") or "").strip()

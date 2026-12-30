@@ -1,5 +1,6 @@
 """Pubblica le schede coda/*.json. Ogni scheda:
 {"video": "3d:video-123:consegna/nome.mp4", "copertina": "3d:video-123:consegna/nome.jpg", "titolo": "...", "descrizione": "...", "tag": ["..."],
+ "solo_tiktok": true per rimandare su TikTok un video gia' uscito su YouTube (facoltativo),
  "privacy": "private|unlisted|public", "ora": "AAAA-MM-GG HH:MM" (Zurigo, facoltativa; richiede privacy public)}
 video e copertina stanno in Motore-3D (vedi prendi.py).
 """
@@ -94,6 +95,22 @@ def metti_copertina(yt, vid: str, jpg: Path) -> bool:
     return ok
 
 
+def rimanda_tiktok(s: dict, cfg: dict) -> None:
+    """Solo TikTok: YouTube e la sua voce nello storico non si toccano, si aggiorna l'id del post."""
+    lista = storico()
+    voce = next((v for v in lista if v["video"] == s.get("video")), None)
+    if not voce or voce["privacy"] != "public":
+        raise ValueError("solo_tiktok: il video deve essere gia' uscito pubblico su YouTube")
+    ora = controlla(s, cfg)
+    video = scarica(s["video"], LAVORO)
+    jpg = copertina_jpg(scarica(s["copertina"], LAVORO)) if s.get("copertina") else None
+    nuovo = tiktok.manda(video, s["titolo"], s.get("tag", []), ora, jpg)
+    voce["tiktok_prima"], voce["tiktok"] = voce.get("tiktok"), nuovo
+    STORICO.write_text(json.dumps(lista, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Rimandato su TikTok: {nuovo}")
+    print(f"TikTok, stato: {tiktok.stato(nuovo)}")
+
+
 def pubblica(yt, s: dict, cfg: dict) -> None:
     # il video e' la chiave: lo stesso file non parte mai due volte
     if any(v["video"] == s.get("video") for v in storico()):
@@ -139,7 +156,8 @@ def main() -> int:
     errori = 0
     for f in schede:
         try:
-            pubblica(yt, json.loads(f.read_text(encoding="utf-8")), cfg)
+            s = json.loads(f.read_text(encoding="utf-8"))
+            rimanda_tiktok(s, cfg) if s.get("solo_tiktok") else pubblica(yt, s, cfg)
             f.unlink()
         except Exception as e:  # una scheda sbagliata non blocca le altre e resta in coda
             errori += 1
