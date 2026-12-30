@@ -10,7 +10,8 @@ Una sessione per ogni video, avviata molte ore prima. Metodo di Mappamondo: poch
 - **Motore-3D** (privato): kit, scene e render sul PC di Gio. Mai mp4, copertine o chiavi qui: questo repo e' pubblico.
 
 ## Ogni video
-1. Quale uscita: la prossima tra 15, 18 e 21 che non ha gia' un video, guardando `coda/` e `data/storico.json` (campo `esce`, ora UTC). Se c'e' gia', fermati.
+1. Quale uscita: la sessione delle 8:41 fa il video delle 15, quella delle 11:41 le 18, quella delle 14:41 le 21. Se `coda/` o `data/storico.json` (campo `esce`)
+   hanno gia' un video per quell'ora di oggi, fermati.
 2. Leggi `data/storico.json` e le views. Un video molto sopra o sotto gli altri: scrivi il perche' in una riga nella skill, "Cosa ha funzionato".
 3. Guarda cosa va adesso su YouTube Shorts (true story, survived, "she", "he"). Prendi il tipo di aggancio, mai storia, testo o titolo di altri.
 4. Scrivi 10 storie e scegli: una persona, un fatto, una svolta, un finale che ripaga. Mai una gia' fatta. Varia: i 3 video del giorno non si somigliano
