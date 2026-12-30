@@ -26,6 +26,7 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 - Protagonista con un colore forte e sempre quello (parka rosso). Cielo o fondo in contrasto con chi parla.
 - Chi, dove, quando in scritta (`LABELS`) a ogni cambio.
 - Sottotitoli a 1400 px di altezza: niente di importante sotto.
+- Canzoni di Gio prima di tutto (Motore-3D, `kuya/musica/`, regole in `kuya/LEGGIMI.md`): scegli quella adatta, mai la stessa degli ultimi 2 video. La voce si deve sentire sempre bene (Gio 30/12). Se nessuna va bene:
 - Musica che segue la storia: tensione, vuoto, respiro; una melodia dell'oggetto che torna nel finale. Silenzio breve prima dei colpi.
 
 ## Ordine del lavoro (circa 3 ore, di cui 1 e un quarto di render)
