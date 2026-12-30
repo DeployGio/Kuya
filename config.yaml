@@ -5,11 +5,11 @@ canale:
 motore: "DeployGio/Motore-3D"   # da qui si prendono i video finiti
 google:
   # App Google di Kuya: l'id non e' segreto; la chiave sta nel secret YT_CLIENT_SECRET.
-  client_id: ""
+  client_id: "402859673779-1ebuf2lscdnmtma4bqjcvpeb77992675.apps.googleusercontent.com"
 video:
   fuso_orario: "Europe/Zurich"
   categoria_youtube: 27     # 27 = Education (storie vere spiegate)
   privacy: "private"        # predefinita: niente diventa pubblico se la scheda non lo dice
 
 # Nome del canale TikTok come appare su Buffer (account Buffer di Kuya). Vuoto = TikTok spento.
-tiktok_buffer_canale: ""
+tiktok_buffer_canale: "blocklabrulezero"
