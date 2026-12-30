@@ -1,0 +1,15 @@
+# Canale Kuya (storie vere in inglese). Questo repo pubblica; i video li fa Motore-3D sul PC.
+canale:
+  id: ""            # UC... : lo scrive da solo "Collega YouTube"; se il canale collegato e' un altro, tutto si ferma
+  lingua: "en"
+motore: "DeployGio/Motore-3D"   # da qui si prendono i video finiti
+google:
+  # App Google di Kuya: l'id non e' segreto; la chiave sta nel secret YT_CLIENT_SECRET.
+  client_id: ""
+video:
+  fuso_orario: "Europe/Zurich"
+  categoria_youtube: 27     # 27 = Education (storie vere spiegate)
+  privacy: "private"        # predefinita: niente diventa pubblico se la scheda non lo dice
+
+# Nome del canale TikTok come appare su Buffer (account Buffer di Kuya). Vuoto = TikTok spento.
+tiktok_buffer_canale: ""
