@@ -13,3 +13,5 @@ video:
 
 # Nome del canale TikTok come appare su Buffer (account Buffer di Kuya). Vuoto = TikTok spento.
 tiktok_buffer_canale: "blocklabrulezero"
+# Etichetta "generato con IA" su TikTok (Gio 30/12): obbligatoria se voce o immagini fatte con l'IA sembrano vere (le nostre voci si').
+tiktok_etichetta_ia: true

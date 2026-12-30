@@ -22,9 +22,19 @@ def buffer() -> str:
     return ", ".join(f"{c.get('service')}: {c.get('name')}" for c in tiktok.canali(tiktok.organizzazione())) or "nessun canale"
 
 
+def etichetta() -> str:
+    """Buffer accetta l'etichetta IA di TikTok? Con @skip il post viene solo controllato, mai creato."""
+    if not os.environ.get("BUFFER_API_KEY", "").strip():
+        return "chiave non ancora messa"
+    tiktok._gql('mutation { createPost(input: {text: "x", channelId: "x", schedulingType: automatic, mode: shareNow, '
+                + tiktok.etichetta_ia() + 'assets: [{video: {id: "x"}}]}) @skip(if: true) { __typename } }')
+    return "accettata da Buffer (" + tiktok.etichetta_ia().strip(" ,") + ")"
+
+
 if __name__ == "__main__":
     errori = 0
-    for nome, prova in (("YouTube", lambda: canale(youtube())["snippet"]["title"]), ("Motore 3D", motore), ("Buffer", buffer)):
+    for nome, prova in (("YouTube", lambda: canale(youtube())["snippet"]["title"]), ("Motore 3D", motore), ("Buffer", buffer),
+                        ("Etichetta IA TikTok", etichetta)):
         try:
             print(f"OK {nome}: {prova()}")
         except (Exception, SystemExit) as e:
