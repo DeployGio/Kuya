@@ -38,7 +38,7 @@ Il fatto e' vero, ma lo VIVE chi guarda. Si prende il modo di raccontare, mai st
 - **La cosa cresce**: 1 spia, poi 27. Ogni passo piu' assurdo del precedente, poi una frase finale che ribalta l'inizio.
 - Fatti, numeri, date ed esito restano veri. Le battute inventate sono solo reazioni ovvie, mai un fatto nuovo; nella descrizione: "Dialogue is dramatized."
 - Tragedie, schiavitu', vittime vere: niente scherzi e niente "you" comico, oppure si sceglie un'altra storia.
-- Esempio di copione: Motore-3D `kuya/video/garbo/copione.json`.
+- Esempio di copione: Motore-3D `kuya/copioni/garbo.json`.
 
 ## Copione
 - 18-24 frasi corte da parlato.
@@ -79,7 +79,7 @@ Tetto: 5 fogli di prova, 1 render (un secondo solo se c'e' un errore vero).
 - Copertina: soggetto grande, 2-4 parole enormi, etichetta TRUE STORY.
 
 ## Storie gia' fatte o da non fare
-Pronta da fare per prima: Garbo (Juan Pujol), copione in Motore-3D `kuya/video/garbo`; fonti: mi5.gov.uk/agent-garbo e en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa.
+Pronta da fare per prima: Garbo (Juan Pujol), copione in Motore-3D `kuya/copioni/garbo.json` (da copiare dopo `nuovo.sh garbo`); fonti: mi5.gov.uk/agent-garbo e en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa.
 Fatte: Violet Jessop (Titanic), Ada Blackjack. Troppo viste: Juliane Koepcke, Harrison Okene, "She survived the Titanic".
 Scartata: Poon Lim, 133 giorni su una zattera (storia di sopravvivenza, gia' troppo vista).
 
