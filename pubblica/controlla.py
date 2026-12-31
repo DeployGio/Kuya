@@ -44,7 +44,8 @@ def usciti() -> str:
 if __name__ == "__main__":
     errori = 0
     for nome, prova in (("YouTube", lambda: canale(youtube())["snippet"]["title"]), ("Motore 3D", motore), ("Buffer", buffer),
-                        ("Etichetta IA TikTok", etichetta), ("Usciti su TikTok", usciti)):
+                        ("Etichetta IA TikTok", etichetta), ("Togliere un post in attesa", lambda: tiktok.togli("x", True) or "richiesta valida"),
+                        ("Usciti su TikTok", usciti)):
         try:
             print(f"OK {nome}: {prova()}")
         except (Exception, SystemExit) as e:
