@@ -90,6 +90,9 @@ Tetto: 5 fogli di prova, 1 render (un secondo solo se c'e' un errore vero).
 SCELTA DA GIO per l'uscita delle 15:00 del 31/12: Garbo (Juan Pujol), copione in Motore-3D `kuya/copioni/garbo.json` (da copiare dopo `nuovo.sh garbo`); fonti: mi5.gov.uk/agent-garbo e en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa.
 Fatte: Violet Jessop (Titanic), Ada Blackjack. Troppo viste: Juliane Koepcke, Harrison Okene, "She survived the Titanic".
 Uscita 1/1/2027: la nave travestita da isola (Abraham Crijnssen, 1942), Motore-3D `kuya/video/isola`.
+Uscita 31/12: Garbo, la spia con 27 agenti inventati (Motore-3D `kuya/video/garbo`).
+Prova dell'automatico 31/12 (NON pubblicata: se Gio dice si' esce quella, non rifarla): l'appartamento segreto nel centro commerciale (Providence, 2003-2007), Motore-3D `kuya/video/mall`.
+Prima di scegliere: `python3 concorrenti.py --storia "parole" "parole"` dice quanti short ci sono gia' e con che views.
 Gia' piene di video con 1-2 mila views (31/12): Reg Spiers nella cassa, capitano di Köpenick, patate di Parmentier, Blondin, cavallo di legno, aliante di Colditz, Corrigan, Tudor e il ghiaccio, imperatore Norton.
 Scartata: Poon Lim, 133 giorni su una zattera (storia di sopravvivenza, gia' troppo vista).
 
@@ -102,3 +105,10 @@ Scartata: Poon Lim, 133 giorni su una zattera (storia di sopravvivenza, gia' tro
 
 ## Cosa ha funzionato
 31/12: tra i primi video tengono meglio quelli con una domanda aperta (scambio di vita col bullo, "quante volte ti rivedro'"); Ada, triste e lenta all'inizio, si guarda circa a meta'. Tra gli altri canali vanno molto sopra la loro media le storie con un trucco, anche con grafica semplice.
+
+## Lezioni della prova del 31/12 (centro commerciale)
+- Un oggetto grande e rosso che torna (il divano) tiene insieme la storia: apre, e chiude con la stessa battuta ("Nice couch").
+- In verticale due persone che portano una cosa larga non ci stanno: la cosa va sopra la testa.
+- Il segreto che sa solo chi guarda si fa vedere in fondo alla scena, mentre i protagonisti ridono (la guardia sulla porta). E' anche la copertina.
+- Un alone di luce davanti ai personaggi li rende grigi: gli aloni vanno sempre dietro.
+- `foglio.sh` con piu' di 12 scene supera i 2 minuti: lanciarlo a pezzi. `subs.py` (1 minuto e mezzo) va lanciato PRIMA di scrivere le scene, cosi' i tempi delle parole sono giusti dal principio.
