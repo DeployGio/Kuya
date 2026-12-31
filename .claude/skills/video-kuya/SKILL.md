@@ -20,14 +20,16 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 
 ## Inizio e tenuta (i numeri dicono che si perde qui)
 - **Secondo 0-2: l'azione strana e' gia' in corso**, in primo piano, con la camera che si muove. Mai il personaggio in piedi che presenta se stesso o il suo stato d'animo. Niente luogo e data nella prima frase.
-- Secondo 2-5: cosa rischia, in una frase. La domanda resta aperta fino alla fine.
+- Prima frase = "He/She + azione strana", senza spiegare perche'. Luogo e anno solo in scritta, dopo il secondo 2.
+- Secondo 3-6: il contrasto (tutti gli altri fanno il contrario, qualcuno lo prende in giro, o cosa succedera' stasera). La domanda resta aperta fino alla fine.
 - Passato e famiglia: al massimo una frase, dopo il secondo 10 e solo se serve al trucco. (Ada: figlio malato e orfanotrofio al secondo 4 hanno fermato la storia.)
 - Ogni 5-7 secondi qualcosa va storto o si scopre un pezzo del trucco. Il trucco si VEDE funzionare: spaccato, vista dall'alto, oggetto aperto.
-- Durata 30-42 secondi, 75-100 parole. Il finale chiude il "come" in una frase e l'ultima immagine si attacca alla prima, cosi' si riguarda.
+- Un personaggio che non ci crede (vicino, guardia, capo) torna alla fine e resta a bocca aperta: fa ridere e chiude il cerchio.
+- Durata 40-55 secondi, 90-125 parole: conta che ogni secondo aggiunga qualcosa, non che sia corto. Il finale chiude il "come" in una frase e l'ultima immagine si attacca alla prima, cosi' si riguarda.
 - Prima del render: guarda solo i primi 3 secondi senza audio. Se non si capisce cosa sta facendo, si rifa' l'inizio.
 
 ## Copione
-- 16-20 frasi corte da parlato.
+- 18-24 frasi corte da parlato.
 - **Una frase, un'azione, ben visibile.** Se non si vede si cambia o si toglie. Si mostra la causa, non solo il risultato.
 - Una persona, un fatto, una svolta. Non tutta la vita. Un oggetto riconoscibile che torna alla fine (le scarpine di Ada).
 - Perche' -> guaio -> peggio -> cosa si inventa -> finale che ripaga. Deve capirsi senza audio.
@@ -49,7 +51,7 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 ## Ordine del lavoro (circa 3 ore, di cui 1 e un quarto di render)
 1. `prepara.sh` in sottofondo mentre cerchi la storia e controlli i fatti.
 2. `nuovo.sh <nome>`, copione, voce. Ascolta i tempi: somma e pause.
-3. `story.py`: 16-22 scene. Persone nuove in `WHO`, luoghi e oggetti nuovi in `gente.py` e `posti.py`.
+3. `story.py`: 18-24 scene. Persone nuove in `WHO`, luoghi e oggetti nuovi in `gente.py` e `posti.py`.
 4. `prova.sh`: 2-3 fogli di provini con inizio, meta' e fine di ogni scena (la camera si muove: il soggetto deve restare intero); correggi finche' ogni scena si legge da piccola.
 5. Copertina, audio, `prefaces.py`, push: parte il render. Intanto sottotitoli e scheda.
 6. Montaggio, `verifica.py`, guarda `/tmp/verifica.jpg` e i fotogrammi a 0, 0,5, 1, 2 e 3 secondi. Poi si pubblica.
