@@ -13,9 +13,21 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 - Ogni video diverso: persona, luogo, colori, musica e regia nati da quella storia. Il kit e' un attrezzo, non uno stampo.
 - Il personaggio Kuya (capelli blu) nelle storie vere non compare: il protagonista e' la persona vera.
 
+## Che storia scegliere (prova dal 31/12, dopo aver guardato i numeri con Gio)
+- Una persona vera con un problema enorme e **un'idea strana che lo risolve**: un trucco, una fuga, una truffa, un'invenzione, un gesto furbo. Chi guarda deve pensare "e perche' lo fa?" oppure "e come fa a funzionare?".
+- Prova della frase: "He [azione assurda]... to [scopo impossibile]". Se l'azione non si disegna in una sola immagine, o non incuriosisce, si cambia storia.
+- Non piu' "e' sopravvissuto N giorni" e naufragi: ce ne sono troppi uguali. Prima di scegliere cerca la storia su YouTube Shorts: se c'e' gia' in tanti video con poche views, si scarta. Mai rifare la storia di un video appena uscito di altri.
+
+## Inizio e tenuta (i numeri dicono che si perde qui)
+- **Secondo 0-2: l'azione strana e' gia' in corso**, in primo piano, con la camera che si muove. Mai il personaggio in piedi che presenta se stesso o il suo stato d'animo. Niente luogo e data nella prima frase.
+- Secondo 2-5: cosa rischia, in una frase. La domanda resta aperta fino alla fine.
+- Passato e famiglia: al massimo una frase, dopo il secondo 10 e solo se serve al trucco. (Ada: figlio malato e orfanotrofio al secondo 4 hanno fermato la storia.)
+- Ogni 5-7 secondi qualcosa va storto o si scopre un pezzo del trucco. Il trucco si VEDE funzionare: spaccato, vista dall'alto, oggetto aperto.
+- Durata 30-42 secondi, 75-100 parole. Il finale chiude il "come" in una frase e l'ultima immagine si attacca alla prima, cosi' si riguarda.
+- Prima del render: guarda solo i primi 3 secondi senza audio. Se non si capisce cosa sta facendo, si rifa' l'inizio.
+
 ## Copione
-- 90-125 parole, 40-52 secondi. 20-24 frasi corte da parlato.
-- Prima frase = il fatto piu' forte, entro 2 secondi, e si VEDE ("This mom is terrified of polar bears" + un orso che si alza dietro di lei).
+- 16-20 frasi corte da parlato.
 - **Una frase, un'azione, ben visibile.** Se non si vede si cambia o si toglie. Si mostra la causa, non solo il risultato.
 - Una persona, un fatto, una svolta. Non tutta la vita. Un oggetto riconoscibile che torna alla fine (le scarpine di Ada).
 - Perche' -> guaio -> peggio -> cosa si inventa -> finale che ripaga. Deve capirsi senza audio.
@@ -37,7 +49,7 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 ## Ordine del lavoro (circa 3 ore, di cui 1 e un quarto di render)
 1. `prepara.sh` in sottofondo mentre cerchi la storia e controlli i fatti.
 2. `nuovo.sh <nome>`, copione, voce. Ascolta i tempi: somma e pause.
-3. `story.py`: 18-24 scene. Persone nuove in `WHO`, luoghi e oggetti nuovi in `gente.py` e `posti.py`.
+3. `story.py`: 16-22 scene. Persone nuove in `WHO`, luoghi e oggetti nuovi in `gente.py` e `posti.py`.
 4. `prova.sh`: 2-3 fogli di provini con inizio, meta' e fine di ogni scena (la camera si muove: il soggetto deve restare intero); correggi finche' ogni scena si legge da piccola.
 5. Copertina, audio, `prefaces.py`, push: parte il render. Intanto sottotitoli e scheda.
 6. Montaggio, `verifica.py`, guarda `/tmp/verifica.jpg` e i fotogrammi a 0, 0,5, 1, 2 e 3 secondi. Poi si pubblica.
@@ -57,4 +69,4 @@ Fatte: Violet Jessop (Titanic), Ada Blackjack. Troppo viste: Juliane Koepcke, Ha
 Pronta da scrivere: Poon Lim, 133 giorni su una zattera (fatti da ricontrollare in `kuya-sorgenti`, FONTI.md).
 
 ## Cosa ha funzionato
-(da riempire con le views vere)
+31/12: tra i primi video tengono meglio quelli con una domanda aperta (scambio di vita col bullo, "quante volte ti rivedro'"); Ada, triste e lenta all'inizio, si guarda circa a meta'. Tra gli altri canali vanno molto sopra la loro media le storie con un trucco, anche con grafica semplice.

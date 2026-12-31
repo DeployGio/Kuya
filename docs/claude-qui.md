@@ -13,9 +13,9 @@ Una sessione per ogni video, avviata molte ore prima. Metodo di Mappamondo: poch
 1. Quale uscita: la sessione delle 8:41 fa il video delle 15, quella delle 11:41 le 18, quella delle 14:41 le 21. Se `coda/` o `data/storico.json` (campo `esce`)
    hanno gia' un video per quell'ora di oggi, fermati.
 2. Leggi `data/storico.json` e le views. Un video molto sopra o sotto gli altri: scrivi il perche' in una riga nella skill, "Cosa ha funzionato".
-3. Guarda cosa va adesso su YouTube Shorts (true story, survived, "she", "he"). Prendi il tipo di aggancio, mai storia, testo o titolo di altri.
-4. Scrivi 10 storie e scegli: una persona, un fatto, una svolta, un finale che ripaga. Mai una gia' fatta. Varia: i 3 video del giorno non si somigliano
-   (epoca, luogo, emozione: sopravvivenza, amore, ingegno, giustizia, gesto gentile).
+3. Guarda cosa va adesso su YouTube Shorts (true story, clever, escape, trick, "why he", "how she"). Prendi il tipo di aggancio, mai storia, testo o titolo di altri.
+4. Scrivi 10 storie e scegli: una persona, un problema, un'idea strana che lo risolve (skill `video-kuya`, "Che storia scegliere"). Mai una gia' fatta. Varia: i 3 video del giorno non si somigliano
+   (epoca, luogo, emozione: fuga, truffa, ingegno, giustizia, gesto gentile).
 5. Controlla ogni fatto su almeno 2 fonti serie. Se e' discusso la voce lo dice ("soldiers said"). Se non torna si toglie.
 6. Copione, voce, scene, prova, render, montaggio, verifica: skill `video-kuya`.
 7. mp4 e jpg finiti in un ramo nuovo di Motore-3D, `kuya-pronto-<nome>` (solo la cartella `pronto/`), poi `coda/<nome>.json` su main qui (formato nel README, con `fonti`).
