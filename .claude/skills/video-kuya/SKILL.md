@@ -20,13 +20,25 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 
 ## Inizio e tenuta (i numeri dicono che si perde qui)
 - **Secondo 0-2: l'azione strana e' gia' in corso**, in primo piano, con la camera che si muove. Mai il personaggio in piedi che presenta se stesso o il suo stato d'animo. Niente luogo e data nella prima frase.
-- Prima frase = "He/She + azione strana", senza spiegare perche'. Luogo e anno solo in scritta, dopo il secondo 2.
+- Prima frase = "You + azione o situazione assurda", senza spiegare perche'. Luogo e anno solo in scritta, dopo il secondo 2.
 - Secondo 3-6: il contrasto (tutti gli altri fanno il contrario, qualcuno lo prende in giro, o cosa succedera' stasera). La domanda resta aperta fino alla fine.
 - Passato e famiglia: al massimo una frase, dopo il secondo 10 e solo se serve al trucco. (Ada: figlio malato e orfanotrofio al secondo 4 hanno fermato la storia.)
 - Ogni 5-7 secondi qualcosa va storto o si scopre un pezzo del trucco. Il trucco si VEDE funzionare: spaccato, vista dall'alto, oggetto aperto.
 - Se nella storia vera c'e' qualcuno che non ci crede (vicino, guardia, capo), torna alla fine e resta a bocca aperta: fa ridere e chiude il cerchio.
 - Durata 40-55 secondi, 90-125 parole: conta che ogni secondo aggiunga qualcosa, non che sia corto. Il finale chiude il "come" in una frase e l'ultima immagine si attacca alla prima, cosi' si riguarda.
 - Prima del render: guarda solo i primi 3 secondi senza audio. Se non si capisce cosa sta facendo, si rifa' l'inizio.
+
+## Come si racconta (Gio 31/12: "guarda TOI Histoire per come racconta le cose")
+Il fatto e' vero, ma lo VIVE chi guarda. Si prende il modo di raccontare, mai storie, frasi, disegni o personaggi di altri.
+- **"You", al presente**: "You are Germany's best spy in London." Il nome vero della persona e la scritta TRUE STORY appaiono in etichetta.
+- **Un segreto che sa solo chi guarda**: subito dopo la prima frase arriva quella che la ribalta ("You've never been to London"). Il gusto e' vedere gli altri che ci cascano.
+- **Scenette, non riassunto**: ogni 8-10 secondi qualcuno parla (3-5 battute brevi in tutto), con voce sua: quinto valore in `copione.json` (bm_george, bm_lewis, af_bella...). Battuta, pausa, reazione.
+- **Narratore serio, cose assurde**: la voce resta calma, la risata la fanno il dettaglio e la pausa. Dettagli piccoli e precisi (una guida turistica, un necrologio), mai aggettivi.
+- **Gag sullo sfondo**: qualcosa di buffo che la voce non commenta.
+- **La cosa cresce**: 1 spia, poi 27. Ogni passo piu' assurdo del precedente, poi una frase finale che ribalta l'inizio.
+- Fatti, numeri, date ed esito restano veri. Le battute inventate sono solo reazioni ovvie, mai un fatto nuovo; nella descrizione: "Dialogue is dramatized."
+- Tragedie, schiavitu', vittime vere: niente scherzi e niente "you" comico, oppure si sceglie un'altra storia.
+- Esempio di copione: Motore-3D `kuya/copioni/garbo.json`.
 
 ## Copione
 - 18-24 frasi corte da parlato.
@@ -67,6 +79,7 @@ Tetto: 5 fogli di prova, 1 render (un secondo solo se c'e' un errore vero).
 - Copertina: soggetto grande, 2-4 parole enormi, etichetta TRUE STORY.
 
 ## Storie gia' fatte o da non fare
+SCELTA DA GIO per l'uscita delle 15:00 del 31/12: Garbo (Juan Pujol), copione in Motore-3D `kuya/copioni/garbo.json` (da copiare dopo `nuovo.sh garbo`); fonti: mi5.gov.uk/agent-garbo e en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa.
 Fatte: Violet Jessop (Titanic), Ada Blackjack. Troppo viste: Juliane Koepcke, Harrison Okene, "She survived the Titanic".
 Scartata: Poon Lim, 133 giorni su una zattera (storia di sopravvivenza, gia' troppo vista).
 
