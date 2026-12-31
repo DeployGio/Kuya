@@ -1,5 +1,6 @@
 """Pubblica le schede coda/*.json. Ogni scheda:
 {"video": "3d:video-123:consegna/nome.mp4", "copertina": "3d:video-123:consegna/nome.jpg", "titolo": "...", "descrizione": "...", "tag": ["..."],
+ "anticipa": true per far uscire subito un video gia' caricato e programmato, senza doppioni (facoltativo),
  "solo_tiktok": true per rimandare su TikTok un video gia' uscito su YouTube (facoltativo),
  "privacy": "private|unlisted|public", "ora": "AAAA-MM-GG HH:MM" (Zurigo, facoltativa; richiede privacy public)}
 video e copertina stanno in Motore-3D (vedi prendi.py).
@@ -111,6 +112,29 @@ def rimanda_tiktok(s: dict, cfg: dict) -> None:
     print(f"TikTok, stato: {tiktok.stato(nuovo)}")
 
 
+def anticipa(yt, s: dict, cfg: dict) -> None:
+    """Fa uscire subito un video programmato: stesso video su YouTube, su TikTok si toglie il post in attesa e si rimanda."""
+    lista = storico()
+    voce = next((v for v in lista if v["video"] == s.get("video")), None)
+    if not voce or not voce.get("esce"):
+        raise ValueError("anticipa: il video deve essere gia' caricato e programmato")
+    adesso = datetime.now(timezone.utc)
+    if datetime.fromisoformat(voce["esce"]) > adesso:
+        yt.videos().update(part="status", body={"id": voce["video_id"], "status": {
+            "privacyStatus": "public", "selfDeclaredMadeForKids": False,
+            "containsSyntheticMedia": bool(s.get("contenuto_sintetico", False))}}).execute()
+        voce["esce"] = adesso.isoformat()
+        STORICO.write_text(json.dumps(lista, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"Uscito ora: https://youtu.be/{voce['video_id']}")
+    post = voce.get("tiktok")
+    if post and not tiktok.stato(post, 1).startswith("scheduled"):
+        print("TikTok: il post non e' piu' in attesa, non lo rimando")
+        return
+    if post:
+        tiktok.togli(post)
+    rimanda_tiktok({k: v for k, v in s.items() if k != "ora"}, cfg)
+
+
 def pubblica(yt, s: dict, cfg: dict) -> None:
     # il video e' la chiave: lo stesso file non parte mai due volte
     if any(v["video"] == s.get("video") for v in storico()):
@@ -157,7 +181,12 @@ def main() -> int:
     for f in schede:
         try:
             s = json.loads(f.read_text(encoding="utf-8"))
-            rimanda_tiktok(s, cfg) if s.get("solo_tiktok") else pubblica(yt, s, cfg)
+            if s.get("anticipa"):
+                anticipa(yt, s, cfg)
+            elif s.get("solo_tiktok"):
+                rimanda_tiktok(s, cfg)
+            else:
+                pubblica(yt, s, cfg)
             f.unlink()
         except Exception as e:  # una scheda sbagliata non blocca le altre e resta in coda
             errori += 1

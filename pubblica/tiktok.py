@@ -147,6 +147,14 @@ def pubblica(canale: str, asset: str, testo: str, quando: str | None = None, cop
     return d["post"]["id"]
 
 
+def togli(post: str, prova: bool = False) -> None:
+    """Toglie da Buffer un post ancora programmato. prova=True controlla solo la richiesta, senza eseguirla."""
+    d = _gql("mutation { deletePost(input: {id: %s}) %s{ __typename ... on MutationError { message } } }"
+             % (json.dumps(post), "@skip(if: true) " if prova else ""))
+    if not prova and d["deletePost"].get("message"):
+        raise RuntimeError(f"Buffer deletePost: {d['deletePost']['message']}")
+
+
 def stato(post: str, giri: int = 12) -> str:
     """Aspetta fino a 4 minuti che Buffer dica com'e' andata: sent, error... Non ferma mai la pubblicazione."""
     st = "sconosciuto"
