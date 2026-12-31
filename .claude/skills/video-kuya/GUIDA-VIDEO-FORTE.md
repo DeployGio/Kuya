@@ -1,6 +1,6 @@
 # Il video forte: come si fa quello del giorno
 
-Un solo video al giorno per canale, uscita verso le 10, preparato il giorno prima. Gio lo vede PRIMA che esca (Gio 31/12 02:04).
+Un solo video al giorno per canale, uscita verso le 10, preparato il giorno prima. Su Kuya esce da solo, senza aspettare il si' (Gio 31/12 02:52).
 Obiettivo: farne pochi che arrivino a centinaia di migliaia. Nessun canale fa 1 milione ogni volta (12 video su 493 tra i rivali contati il 31/12).
 
 ## 1. Guarda cosa va oggi (2 minuti)
