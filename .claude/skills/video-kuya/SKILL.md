@@ -112,3 +112,4 @@ Scartata: Poon Lim, 133 giorni su una zattera (storia di sopravvivenza, gia' tro
 - Il segreto che sa solo chi guarda si fa vedere in fondo alla scena, mentre i protagonisti ridono (la guardia sulla porta). E' anche la copertina.
 - Un alone di luce davanti ai personaggi li rende grigi: gli aloni vanno sempre dietro.
 - `foglio.sh` con piu' di 12 scene supera i 2 minuti: lanciarlo a pezzi. `subs.py` (1 minuto e mezzo) va lanciato PRIMA di scrivere le scene, cosi' i tempi delle parole sono giusti dal principio.
+- Il render e' durato oltre 2 ore invece di 1 e un quarto: le scene con la folla costavano 4 volte le altre. Il kit ora prepara ogni immagine 5-10 volte piu' in fretta. Resta la regola: massimo una scena di folla, corta. Se dopo 30 minuti di render ne e' fatto meno di un terzo, l'uscita si sposta piu' tardi lo stesso giorno e lo si scrive subito nella discussione.
