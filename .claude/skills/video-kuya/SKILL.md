@@ -89,7 +89,16 @@ Tetto: 5 fogli di prova, 1 render (un secondo solo se c'e' un errore vero).
 ## Storie gia' fatte o da non fare
 SCELTA DA GIO per l'uscita delle 15:00 del 31/12: Garbo (Juan Pujol), copione in Motore-3D `kuya/copioni/garbo.json` (da copiare dopo `nuovo.sh garbo`); fonti: mi5.gov.uk/agent-garbo e en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa.
 Fatte: Violet Jessop (Titanic), Ada Blackjack. Troppo viste: Juliane Koepcke, Harrison Okene, "She survived the Titanic".
+Uscita 1/1/2027: la nave travestita da isola (Abraham Crijnssen, 1942), Motore-3D `kuya/video/isola`.
+Gia' piene di video con 1-2 mila views (31/12): Reg Spiers nella cassa, capitano di Köpenick, patate di Parmentier, Blondin, cavallo di legno, aliante di Colditz, Corrigan, Tudor e il ghiaccio, imperatore Norton.
 Scartata: Poon Lim, 133 giorni su una zattera (storia di sopravvivenza, gia' troppo vista).
+
+## Lezioni del 1/1 (isola)
+- Ormai ogni storia famosa ha gia' decine di short: conta se qualcuno di canali piccoli fa 10 volte la media (l'isola: 17-32 mila contro 1-2 mila). Se si', la leva funziona; la differenza la fanno dettagli che gli altri non hanno.
+- I dettagli buoni stanno nelle fonti del posto e nella lingua del posto (museo olandese: mezzo equipaggio rimasto a terra, due scimmie a bordo). Cercare sempre anche li'.
+- Le pause dentro una frase spostano le parole: prima di fissare i tempi delle scene lanciare `subs.py` e guardare `env` in v.json (erano sbagliati fino a 1 secondo).
+- Provino ogni 0,2 s prima del render: le scene ferme oltre 1 secondo si vedono subito. Rimedi usati: camera che si allontana e scopre il resto, occhi che si aprono nel buio, chi guarda due volte.
+- Oggetti in mano: carta all'altezza del petto, asta e ascia dal lato opposto alla faccia.
 
 ## Cosa ha funzionato
 31/12: tra i primi video tengono meglio quelli con una domanda aperta (scambio di vita col bullo, "quante volte ti rivedro'"); Ada, triste e lenta all'inizio, si guarda circa a meta'. Tra gli altri canali vanno molto sopra la loro media le storie con un trucco, anche con grafica semplice.
