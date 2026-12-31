@@ -8,6 +8,8 @@ description: Fa uno short di Kuya (storia vera in inglese con gli omini 3D in Bl
 Il kit e la guida ai comandi stanno in Motore-3D: `kuya/LEGGIMI.md` (leggilo tutto) e l'esempio completo `kuya/video/ada` (per il codice e la grafica: storia e inizio NON sono da imitare).
 Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 
+Prima dell'idea: `GUIDA-VIDEO-FORTE.md` qui accanto e `python3 concorrenti.py storie` (cosa va oggi, senza PC). Si prende la leva, mai storia o frasi. Dove differisce, vale questa skill.
+
 ## Cosa vuole Gio
 - Storie vere di persone. "Si capisca meglio", "puo' andare piu' veloce".
 - Ogni video diverso: persona, luogo, colori, musica e regia nati da quella storia. Il kit e' un attrezzo, non uno stampo.
