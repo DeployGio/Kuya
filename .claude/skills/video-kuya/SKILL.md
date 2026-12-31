@@ -79,7 +79,7 @@ Tetto: 5 fogli di prova, 1 render (un secondo solo se c'e' un errore vero).
 - Copertina: soggetto grande, 2-4 parole enormi, etichetta TRUE STORY.
 
 ## Storie gia' fatte o da non fare
-Pronta da fare per prima: Garbo (Juan Pujol), copione in Motore-3D `kuya/copioni/garbo.json` (da copiare dopo `nuovo.sh garbo`); fonti: mi5.gov.uk/agent-garbo e en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa.
+SCELTA DA GIO per l'uscita delle 15:00 del 31/12: Garbo (Juan Pujol), copione in Motore-3D `kuya/copioni/garbo.json` (da copiare dopo `nuovo.sh garbo`); fonti: mi5.gov.uk/agent-garbo e en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa.
 Fatte: Violet Jessop (Titanic), Ada Blackjack. Troppo viste: Juliane Koepcke, Harrison Okene, "She survived the Titanic".
 Scartata: Poon Lim, 133 giorni su una zattera (storia di sopravvivenza, gia' troppo vista).
 
