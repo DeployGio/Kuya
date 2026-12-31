@@ -66,7 +66,7 @@ Il fatto e' vero, ma lo VIVE chi guarda. Si prende il modo di raccontare, mai st
 
 - Suggerimenti dai rivali Roblox (31/12, da provare): facce piu' grandi, luce che cambia durante la storia, pochi posti curati visti da molte angolazioni.
 
-## Ordine del lavoro (dalle 8:41; render sul PC dalle 13, circa 1 ora e un quarto)
+## Ordine del lavoro (render sul PC al proprio turno, circa 1 ora e un quarto)
 1. `prepara.sh` in sottofondo mentre cerchi la storia e controlli i fatti.
 2. `nuovo.sh <nome>`, copione, voce. Ascolta i tempi: somma e pause.
 3. I tre inizi a confronto, poi `story.py`: 18-24 scene. Persone nuove in `WHO`, luoghi e oggetti nuovi in `gente.py` e `posti.py`.
