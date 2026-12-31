@@ -5,7 +5,7 @@ description: Fa uno short di Kuya (storia vera in inglese con gli omini 3D in Bl
 
 # Short di Kuya
 
-Il kit e la guida ai comandi stanno in Motore-3D: `kuya/LEGGIMI.md` (leggilo tutto) e l'esempio completo `kuya/video/ada`.
+Il kit e la guida ai comandi stanno in Motore-3D: `kuya/LEGGIMI.md` (leggilo tutto) e l'esempio completo `kuya/video/ada` (per il codice e la grafica: storia e inizio NON sono da imitare).
 Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 
 ## Cosa vuole Gio
@@ -24,7 +24,7 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 - Secondo 3-6: il contrasto (tutti gli altri fanno il contrario, qualcuno lo prende in giro, o cosa succedera' stasera). La domanda resta aperta fino alla fine.
 - Passato e famiglia: al massimo una frase, dopo il secondo 10 e solo se serve al trucco. (Ada: figlio malato e orfanotrofio al secondo 4 hanno fermato la storia.)
 - Ogni 5-7 secondi qualcosa va storto o si scopre un pezzo del trucco. Il trucco si VEDE funzionare: spaccato, vista dall'alto, oggetto aperto.
-- Un personaggio che non ci crede (vicino, guardia, capo) torna alla fine e resta a bocca aperta: fa ridere e chiude il cerchio.
+- Se nella storia vera c'e' qualcuno che non ci crede (vicino, guardia, capo), torna alla fine e resta a bocca aperta: fa ridere e chiude il cerchio.
 - Durata 40-55 secondi, 90-125 parole: conta che ogni secondo aggiunga qualcosa, non che sia corto. Il finale chiude il "come" in una frase e l'ultima immagine si attacca alla prima, cosi' si riguarda.
 - Prima del render: guarda solo i primi 3 secondi senza audio. Se non si capisce cosa sta facendo, si rifa' l'inizio.
 
@@ -32,7 +32,7 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 - 18-24 frasi corte da parlato.
 - **Una frase, un'azione, ben visibile.** Se non si vede si cambia o si toglie. Si mostra la causa, non solo il risultato.
 - Una persona, un fatto, una svolta. Non tutta la vita. Un oggetto riconoscibile che torna alla fine (le scarpine di Ada).
-- Perche' -> guaio -> peggio -> cosa si inventa -> finale che ripaga. Deve capirsi senza audio.
+- Azione strana -> contrasto -> guaio -> come funziona il trucco -> finale che ripaga. Deve capirsi senza audio.
 - Morti e tragedie con rispetto, senza sangue.
 
 ## Grafica e dinamica (Gio 31/12: "usa piu' skill per rendere meglio i video graficamente", "falli piu' dinamici")
@@ -68,7 +68,7 @@ Tetto: 5 fogli di prova, 1 render (un secondo solo se c'e' un errore vero).
 
 ## Storie gia' fatte o da non fare
 Fatte: Violet Jessop (Titanic), Ada Blackjack. Troppo viste: Juliane Koepcke, Harrison Okene, "She survived the Titanic".
-Pronta da scrivere: Poon Lim, 133 giorni su una zattera (fatti da ricontrollare in `kuya-sorgenti`, FONTI.md).
+Scartata: Poon Lim, 133 giorni su una zattera (storia di sopravvivenza, gia' troppo vista).
 
 ## Cosa ha funzionato
 31/12: tra i primi video tengono meglio quelli con una domanda aperta (scambio di vita col bullo, "quante volte ti rivedro'"); Ada, triste e lenta all'inizio, si guarda circa a meta'. Tra gli altri canali vanno molto sopra la loro media le storie con un trucco, anche con grafica semplice.
