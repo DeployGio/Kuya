@@ -38,7 +38,8 @@ def usciti() -> str:
     if not os.environ.get("BUFFER_API_KEY", "").strip():
         return "chiave non ancora messa"
     storico = json.loads((Path(__file__).resolve().parent.parent / "data" / "storico.json").read_text(encoding="utf-8"))
-    return "".join(f"\n   {v['titolo']}: {tiktok.stato(v['tiktok'], 1)}" for v in storico[-3:] if v.get("tiktok")) or "nessuno"
+    return "".join(f"\n   {v['titolo']}: {tiktok.stato(v['tiktok'], 1)}"
+                   + (f" (post di prima: {tiktok.stato(v['tiktok_prima'], 1)})" if v.get("tiktok_prima") else "") for v in storico[-3:] if v.get("tiktok")) or "nessuno"
 
 
 if __name__ == "__main__":
