@@ -28,6 +28,10 @@ Giudizi di Gio sui primi 9 short: Motore-3D, ramo `kuya-sorgenti`, `KUYA.md`.
 - Durata 40-55 secondi, 90-125 parole: conta che ogni secondo aggiunga qualcosa, non che sia corto. Il finale chiude il "come" in una frase e l'ultima immagine si attacca alla prima, cosi' si riguarda.
 - Prima del render: guarda solo i primi 3 secondi senza audio. Se non si capisce cosa sta facendo, si rifa' l'inizio.
 
+- **Tre inizi a confronto** (dal 1/1): per la storia scelta disegna 3 versioni diverse dei primi 3 secondi (azione, inquadratura o prima frase diversa, non tre ritocchi). Provini a 0, 0,5, 1, 2 e 3 secondi in un foglio unico, piccoli come sul telefono e senza audio. Si tiene quella che si capisce prima e fa chiedere "perche'?"; il motivo in una riga nella discussione Kuya. Solo dopo si fa il resto.
+- **Una storia sola che cresce fino a una svolta.** Rileggi ogni scena: se togliendola la storia si capisce lo stesso, via.
+- **Obiettivo in YouTube Studio: almeno 75% che resta a guardare e 80% guardato.** Per ora: Bully 70% e 86%, Ada 60% e circa 50%.
+
 ## Come si racconta (Gio 31/12: "guarda TOI Histoire per come racconta le cose")
 Il fatto e' vero, ma lo VIVE chi guarda. Si prende il modo di raccontare, mai storie, frasi, disegni o personaggi di altri.
 - **"You", al presente**: "You are Germany's best spy in London." Il nome vero della persona e la scritta TRUE STORY appaiono in etichetta.
@@ -60,10 +64,12 @@ Il fatto e' vero, ma lo VIVE chi guarda. Si prende il modo di raccontare, mai st
 - Canzoni di Gio prima di tutto (Motore-3D, `kuya/musica/`, regole in `kuya/LEGGIMI.md`): scegli quella adatta, mai la stessa degli ultimi 2 video. La voce si deve sentire sempre bene (Gio 30/12). Se nessuna va bene:
 - Musica che segue la storia: tensione, vuoto, respiro; una melodia dell'oggetto che torna nel finale. Silenzio breve prima dei colpi.
 
-## Ordine del lavoro (circa 3 ore, di cui 1 e un quarto di render)
+- Suggerimenti dai rivali Roblox (31/12, da provare): facce piu' grandi, luce che cambia durante la storia, pochi posti curati visti da molte angolazioni.
+
+## Ordine del lavoro (dalle 8:41; render sul PC dalle 13, circa 1 ora e un quarto)
 1. `prepara.sh` in sottofondo mentre cerchi la storia e controlli i fatti.
 2. `nuovo.sh <nome>`, copione, voce. Ascolta i tempi: somma e pause.
-3. `story.py`: 18-24 scene. Persone nuove in `WHO`, luoghi e oggetti nuovi in `gente.py` e `posti.py`.
+3. I tre inizi a confronto, poi `story.py`: 18-24 scene. Persone nuove in `WHO`, luoghi e oggetti nuovi in `gente.py` e `posti.py`.
 4. `prova.sh`: 2-3 fogli di provini con inizio, meta' e fine di ogni scena (la camera si muove: il soggetto deve restare intero); correggi finche' ogni scena si legge da piccola.
 5. Copertina, audio, `prefaces.py`, push: parte il render. Intanto sottotitoli e scheda.
 6. Montaggio, `verifica.py`, guarda `/tmp/verifica.jpg` e i fotogrammi a 0, 0,5, 1, 2 e 3 secondi. Poi si pubblica.
