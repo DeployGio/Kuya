@@ -3,6 +3,7 @@
   python3 concorrenti.py mappe            # oppure: roblox, storie
   python3 concorrenti.py mappe --foto x.png   # in più un foglio coi 3 fotogrammi dei 10 video più forti
 Guarda gli ultimi 15 video di ogni canale (con data e views) e gli Shorts trovati con le ricerche; mette in cima chi fa più views AL GIORNO.
+  python3 concorrenti.py --storia "carl garbo spy" "island ship ww2"   # quanto e' gia' coperta una storia (Shorts: titolo, views, eta')
 "×N" = quante volte la mediana del suo canale. Un canale piccolo con ×20 insegna più di uno grande con ×1. Copiare MAI: si prende la leva, non l'idea."""
 import sys, re, json, html, subprocess, statistics as st, datetime as dt, urllib.parse as u
 from concurrent.futures import ThreadPoolExecutor as Pool
@@ -45,7 +46,25 @@ def ricerca(q):
             for y in x: w(y)
     if m: w(json.loads(m[1]))
     return o
+def storia(q):
+    "Shorts gia' fatti su una storia, i piu' visti in cima"
+    h = get('https://www.youtube.com/results?search_query='+u.quote(q)+'&sp=EgIYAQ%253D%253D'); m = re.search(r'var ytInitialData = (\{.*?\});</script>', h); o = []
+    def giu(x):
+        if isinstance(x, dict):
+            if 'shortsLockupViewModel' in x: o.append(x['shortsLockupViewModel'].get('accessibilityText', ''))
+            for y in x.values(): giu(y)
+        elif isinstance(x, list):
+            for y in x: giu(y)
+    if m: giu(json.loads(m[1]))
+    return sorted(((num(a) or 0, a) for a in dict.fromkeys(o)), reverse=True)
 def main():
+    if '--storia' in sys.argv:
+        Q = sys.argv[sys.argv.index('--storia')+1:]
+        with Pool(8) as p:
+            for q, o in zip(Q, p.map(storia, Q)):
+                print(f"\n## {q}: {len(o)} short, {sum(v >= 20000 for v, _ in o)} sopra 20 mila")
+                for _, a in o[:7]: print('  ', a.split(' - riproduci')[0][:130])
+        return
     k = sys.argv[1] if len(sys.argv) > 1 else 'mappe'; C, Q = G[k]
     with Pool(6) as p: A = list(p.map(canale, C)); B = list(p.map(ricerca, Q))
     for c, o in A: print(f"{c:22s}", 'non letto' if not o else f"mediana {int(st.median([a['v'] for a in o])):>8,} | migliore {max(a['v'] for a in o):>9,} | {len(o)/max(max(a['g'] for a in o),.5):.1f} video al giorno")
@@ -59,8 +78,8 @@ def main():
         W = Image.new('RGB', (10*182, 3*322+22)); d = ImageDraw.Draw(W)
         for i, a in enumerate(R[:10]):
             d.text((i*182+3, 4), f"{i+1}. {a['v']//1000}k {a['c'][:16]}", fill='white')
-            for y in range(3):
-                try: W.paste(Image.open(io.BytesIO(get(f"https://i.ytimg.com/vi/{a['id']}/oar{y+1}.jpg", True))).convert('RGB').resize((180, 320)), (i*182, 22+y*322))
+            for y in range(3):  # frame0 c'e' sempre; gli oar 1-3 spesso no (foglio grigio, 31/12)
+                try: W.paste(Image.open(io.BytesIO(get(f"https://i.ytimg.com/vi/{a['id']}/{'frame0' if not y else 'oar%d' % (y+1)}.jpg", True))).convert('RGB').resize((180, 320)), (i*182, 22+y*322))
                 except Exception: pass
         f = sys.argv[sys.argv.index('--foto')+1]; W.save(f); print('foglio:', f)
 main()
