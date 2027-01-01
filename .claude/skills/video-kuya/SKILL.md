@@ -1,6 +1,6 @@
 ---
 name: video-kuya
-description: Fa uno short di Kuya (storia vera in inglese con gli omini 3D in Blender), dalla storia al video finito. Usala per ogni video o prova del canale Kuya.
+description: Fa uno short di Kuya (storia vera in inglese con gli omini 3D in Blender), dalla storia al video finito. Usala solo quando Gio chiede una storia vera in 3D; i video normali dal 2/1/2027 usano la skill video-carta.
 ---
 
 # Short di Kuya

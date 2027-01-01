@@ -6,6 +6,10 @@
 **Tutto automatico: esce da solo, senza aspettare il si' di Gio** (Gio 31/12 02:52: "fallo uscire di sicuro, voglio che e' automatizzato da tutti i canali"). Il video finito si manda comunque nella discussione Kuya. Se avanza tempo si migliorano le scene deboli e si tengono le versioni finche' non e' uscito.
 Una sessione per video: il tempo va quasi tutto nella scelta della storia e nei primi 3 secondi. Metodo di Mappamondo: poche regole, si guarda cosa va, idea originale, regia fatta apposta per la storia.
 
+> **DAL 2/1/2027 LO STILE E' QUELLO DI CARTA** (Gio 1/1 06:33: "secondo me dobbiamo fare video cosi'"): skill `.claude/skills/video-carta`, kit in Motore-3D `kuya/carta/`.
+> Tutto nel cloud: la parte "Il PC" e i render sul PC qui sotto valgono solo per le storie vere in 3D (skill `video-kuya`), che si fanno solo se Gio le chiede.
+> Restano uguali: due video al giorno (15 e 19), fatti lo stesso giorno, escono da soli, pubblicazione e regole fisse.
+
 ## Chi fa cosa
 - **Questo repo**: istruzioni, storico e pubblicazione (YouTube + TikTok).
 - **Motore-3D** (privato): kit, scene e render sul PC di Gio. Mai mp4, copertine o chiavi qui: questo repo e' pubblico.
