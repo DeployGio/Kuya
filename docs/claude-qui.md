@@ -6,17 +6,10 @@
 **Tutto automatico: esce da solo, senza aspettare il si' di Gio** (Gio 31/12 02:52: "fallo uscire di sicuro, voglio che e' automatizzato da tutti i canali"). Il video finito si manda comunque nella discussione Kuya. Se avanza tempo si migliorano le scene deboli e si tengono le versioni finche' non e' uscito.
 Una sessione per video: il tempo va quasi tutto nella scelta della storia e nei primi 3 secondi. Metodo di Mappamondo: poche regole, si guarda cosa va, idea originale, regia fatta apposta per la storia.
 
-> **DAL 2/1/2027: TRE VIDEO AL GIORNO, UNO PER STILE** (Gio 1/1 15:18). Escono alle **15, 18 e 21** di Zurigo, fatti il giorno stesso, da soli. Questo blocco vince su tutto il resto di questa pagina.
-> - **Carta**: skill `video-carta`, kit Motore-3D `kuya/carta/`. **Ombre** e **videogioco**: skill `video-mosse`, kit `kuya/mosse/`.
-> - Lo stile cambia orario ogni giorno, per un confronto giusto. Giorno del mese diviso 3, resto:
->
-> | resto | 15:00 | 18:00 | 21:00 |
-> |---|---|---|---|
-> | 0 | carta | ombre | videogioco |
-> | 1 | videogioco | carta | ombre |
-> | 2 | ombre | videogioco | carta |
->
-> - Tutto nel cloud: la parte "Il PC" e i render sul PC qui sotto valgono solo per le storie vere in 3D (skill `video-kuya`), che si fanno solo se Gio le chiede.
+> **DAL 2/1/2027: DUE VIDEO AL GIORNO, UN SOLO STILE** (Gio 1/1 22:50-23:00). Escono alle **14:00 e alle 20:00** di Zurigo, fatti il giorno stesso, da soli. Questo blocco vince su tutto il resto di questa pagina.
+> - Skill **`video-toon`**, kit Motore-3D `kuya/toon/`: cartone 3D coi contorni neri, storie vere di chi fa una cosa che sembra folle e si scopre geniale. Personaggi e luoghi nuovi ogni volta.
+> - Carta, ombre, videogioco e storie in Blender (`video-carta`, `video-mosse`, `video-kuya`) si fanno solo se Gio le chiede.
+> - Tutto nel cloud: la parte "Il PC" qui sotto non serve.
 
 ## Chi fa cosa
 - **Questo repo**: istruzioni, storico e pubblicazione (YouTube + TikTok).

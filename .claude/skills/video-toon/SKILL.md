@@ -1,0 +1,52 @@
+---
+name: video-toon
+description: Fa uno short di Kuya nello stile unico dall'1/1/2027, cartone 3D coi contorni neri, su una persona vera che fa una cosa che sembra folle e si scopre geniale. Usala per OGNI video di Kuya, automatico o chiesto da Gio.
+---
+
+# Il video di Kuya (stile unico dall'1/1/2027)
+
+Gio 1/1/2027, dopo la prova della sedia: "da oggi in poi facciamo solo video cosi'". Carta, ombre e videogioco non si fanno piu'.
+"Mi piace perche' dici prima: questo signore deve... c'e' subito qualcosa che fa mantenere l'attenzione, perche' dici se si muove esplode, e poi spieghi la storia. Se li fai sempre tutti cosi' e poi con una bella regia, i disegni fatti cosi' bene..."
+Kit ed esempio: Motore-3D `kuya/toon/` (leggi `LEGGIMI.md`). Tutto nel cloud, niente PC di Gio, zero spesa.
+
+## Regole di Gio
+- **Solo fatti veri.** Ogni fatto da una fonte seria letta davvero, i fatti centrali da due. Leggende e numeri dubbi si tolgono o si cambia storia.
+- **Personaggi e luoghi NUOVI in ogni storia.** Resta uguale solo lo stile dei disegni. L'omino coi baffi e' la foto del canale, non il protagonista fisso.
+- **Inizio:** la cosa assurda nella prima frase, il pericolo nella seconda ("If he falls asleep, this whole hill blows up"), gia' mostrato. La spiegazione viene dopo.
+- Due al giorno, fatti bene. Disegni curati, bella regia, mondi larghi e pieni di dettagli, storie che crescono.
+
+## La storia
+20 idee, una sola. Deve passare tre prove: si capisce in una frase; si vede in una sola immagine senza audio; chi guarda pensa "ma perche'?". Una PERSONA (o un gruppo piccolo) che fa una cosa che sembra stupida, e funziona.
+`python3 .claude/skills/video-kuya/concorrenti.py --storia "parole"`: se il tema e' gia' coperto da decine di short, si cambia. Mai testo, disegni o titoli di altri. Variare epoca, luogo ed emozione rispetto agli ultimi 4 video.
+
+Banca idee (da verificare prima di usarle): nave olandese travestita da isola tropicale, 1942 (Abraham Crijnssen); pompiere che accende un fuoco davanti a se', Mann Gulch 1949 (Wagner Dodge); donna pagata per sparare piselli alle finestre, Londra; palazzi di Chicago sollevati con la gente dentro; esercito di carri gonfiabili, 1944.
+
+## Il copione (45-65 secondi)
+1. Cosa assurda + pericolo (0-6 s), e il disastro si vede subito, poi riavvolto.
+2. Dettagli concreti, un numero, il problema che cresce.
+3. Il momento in cui va male, e la cosa assurda salva tutto.
+4. Qualcuno dice quello che pensa chi guarda ("Get this man a proper chair!") con la sua voce; la risposta spiega il trucco.
+5. Dove e quando: luogo e anno a schermo. Un fatto umano che pesa.
+6. Due regole o dettagli strani e veri, veloci.
+7. L'ultima crescita: la volta che non basta, e cosa si fa.
+8. Ultima frase che ribalta la prima; ultima inquadratura uguale alla prima.
+Frasi corte, parole semplici, battute nei disegni (cartelli, animali, oggetti) piu' che nella voce. Morti veri: una frase sobria, mai battute sopra.
+
+## Regia
+Un'inquadratura ogni 1,5-2,5 s, ognuna agganciata a una parola. Camera SEMPRE in movimento. Alternare dettaglio estremo, primo piano, figura intera, panorama; almeno 5 luoghi, almeno 2 larghi. Quello che dice la voce si vede nello stesso istante. Un fuori programma comico ogni 8-10 secondi.
+Effetti su ogni gesto, musica scritta sulla storia (cambia quando cambia la scena, tace prima dei colpi).
+
+## Ordine del lavoro (circa 2-3 ore)
+`nuovo.sh`; idee, fonti, copione; voce e tempi; luoghi e personaggi nuovi (`extra.js`, `toon.js`); inquadrature (`s.js`); foglio di tutte le inquadrature e dei secondi 0, 0,5, 1, 2, 3, corretto finche' e' pulito; `film.sh` in sottofondo; intanto musica, effetti e copertina; controllo; pubblicazione.
+
+## Controllo (Gio potrebbe non vederlo prima: e' tuo)
+`foglio.jpg` guardato tutto (facce coperte, scritte tagliate, oggetti davanti, scene ferme), `sentito.txt` uguale al copione, fotogrammi giusti, circa -14,5 LUFS, fatti uguali alle fonti. Con un errore non esce.
+
+## Titolo, descrizione, copertina
+Titolo max 60 caratteri, la cosa assurda ("He Was Paid to Sit on a Chair With One Leg"). Descrizione: due righe di aggancio, la storia vera in breve, "Animated, with an AI voice. Original music.", fonti, massimo 5 hashtag. Copertina (`foto -1`): il personaggio nel momento peggiore, 4-6 parole enormi.
+
+## Fatti
+- La sedia con una gamba sola (Nobel, Ardeer), 1/1/2027.
+
+## Cosa ha funzionato
+(da riempire con i numeri)
