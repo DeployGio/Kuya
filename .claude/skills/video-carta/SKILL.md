@@ -1,6 +1,6 @@
 ---
 name: video-carta
-description: Fa uno short di Kuya nello stile approvato l'1/1/2027, mondo di carta in 3D sulla vita e sull'eta', voce calda inglese e musica scritta sulla storia. Usala per ogni video nuovo di Kuya.
+description: Fa uno short di Kuya nello stile approvato l'1/1/2027, mondo di carta in 3D sulla vita e sull'eta', voce calda inglese e musica scritta sulla storia. Usala quando il turno del giorno e' carta (uno dei tre stili, vedi docs/claude-qui.md).
 ---
 
 # Short di carta (stile di Kuya dall'1/1/2027)
