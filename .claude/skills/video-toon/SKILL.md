@@ -19,7 +19,7 @@ Kit ed esempio: Motore-3D `kuya/toon/` (leggi `LEGGIMI.md`). Tutto nel cloud, ni
 20 idee, una sola. Deve passare tre prove: si capisce in una frase; si vede in una sola immagine senza audio; chi guarda pensa "ma perche'?". Una PERSONA (o un gruppo piccolo) che fa una cosa che sembra stupida, e funziona.
 `python3 .claude/skills/video-kuya/concorrenti.py --storia "parole"`: se il tema e' gia' coperto da decine di short, si cambia. Mai testo, disegni o titoli di altri. Variare epoca, luogo ed emozione rispetto agli ultimi 4 video.
 
-Banca idee (da verificare prima di usarle): nave olandese travestita da isola tropicale, 1942 (Abraham Crijnssen); pompiere che accende un fuoco davanti a se', Mann Gulch 1949 (Wagner Dodge); donna pagata per sparare piselli alle finestre, Londra; palazzi di Chicago sollevati con la gente dentro; esercito di carri gonfiabili, 1944.
+Banca idee (da verificare prima di usarle): pompiere che accende un fuoco davanti a se', Mann Gulch 1949 (Wagner Dodge); donna pagata per sparare piselli alle finestre, Londra; palazzi di Chicago sollevati con la gente dentro; esercito di carri gonfiabili, 1944.
 
 ## Il copione (45-65 secondi)
 1. Cosa assurda + pericolo (0-6 s), e il disastro si vede subito, poi riavvolto.
@@ -47,6 +47,7 @@ Titolo max 60 caratteri, la cosa assurda ("He Was Paid to Sit on a Chair With On
 
 ## Fatti
 - La sedia con una gamba sola (Nobel, Ardeer), 1/1/2027.
+- La nave travestita da isola (Abraham Crijnssen, 1942), 1/1/2027: mondo piu' largo, 35 inquadrature, 74 secondi.
 
 ## Cosa ha funzionato
 (da riempire con i numeri)
