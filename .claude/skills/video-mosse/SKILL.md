@@ -27,7 +27,9 @@ Kit ed esempi finiti in Motore-3D, `kuya/mosse/` (leggi `LEGGIMI.md`). Tutto nel
 
 ## OMBRE
 - Sagome nere su cieli accesi, teatro d'ombre: una luce forte, profondita' in tre piani, un solo colore che conta (rosso = pericolo). Occhi e bocca chiari, cosi' le facce si leggono.
-- Musica cinematografica scritta sulla storia (archi, piano, silenzio prima del colpo), mai la canzone a 64 bit. Ambienti veri: vento, acqua, grilli.
+- Musica: le canzoni di Gio prima di tutto (Motore-3D `kuya/musica/`, come si usano in `kuya/mosse/LEGGIMI.md`, "canzoni.py"). Per le ombre c'e' "Sirens" (Gio 1/1: "la parte in mezzo puo' andare bene per i video con l'ombra"): tensione sulle mosse sbagliate, si apre sulla mossa giusta. Mai la stessa canzone in due video di ombre di fila: in mezzo, musica cinematografica scritta sulla storia (archi, piano, silenzio prima del colpo). Mai la canzone a 64 bit.
+- **Con una canzone di un altro il video dura massimo 58 secondi** (YouTube blocca gli Short sopra il minuto se la riconosce): due mosse sbagliate invece di tre, o frasi piu' corte.
+- Ambienti veri: vento, acqua, grilli.
 
 ## Ordine del lavoro (circa 2 ore)
 `nuovo.sh` in sottofondo; idea, fonti, copione; voce e tempi; `st.js` (scene, pose, oggetti); foglio di prova di tutte le scene e dei secondi 0, 0,5, 1, 2, 3; suoni; `film.sh`; controllo; copertina.
