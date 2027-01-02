@@ -1,6 +1,7 @@
 """Pubblica le schede coda/*.json. Ogni scheda:
 {"video": "3d:video-123:consegna/nome.mp4", "copertina": "3d:video-123:consegna/nome.jpg", "titolo": "...", "descrizione": "...", "tag": ["..."],
  "anticipa": true per far uscire subito un video gia' caricato e programmato, senza doppioni (facoltativo),
+ "sostituisce": "3d:..." = chiave "video" di un video ancora programmato: caricato questo, quello non esce piu' (resta privato su YouTube, via da Buffer),
  "solo_tiktok": true per rimandare su TikTok un video gia' uscito su YouTube (facoltativo),
  "privacy": "private|unlisted|public", "ora": "AAAA-MM-GG HH:MM" (Zurigo, facoltativa; richiede privacy public)}
 video e copertina stanno in Motore-3D (vedi prendi.py).
@@ -135,12 +136,40 @@ def anticipa(yt, s: dict, cfg: dict) -> None:
     rimanda_tiktok({k: v for k, v in s.items() if k != "ora"}, cfg)
 
 
+def in_attesa(chiave: str) -> dict:
+    """La voce di un video programmato e non ancora uscito, oppure un errore."""
+    voce = next((v for v in storico() if v["video"] == chiave), None)
+    if not voce or not voce.get("esce") or datetime.fromisoformat(voce["esce"]) <= datetime.now(timezone.utc):
+        raise ValueError("sostituisce: quel video non e' in attesa di uscire")
+    return voce
+
+
+def ferma(yt, chiave: str, nuovo: str) -> None:
+    """Un video programmato non esce piu': su YouTube resta privato senza orario (non si cancella), su TikTok si toglie il post in attesa."""
+    vid = in_attesa(chiave)["video_id"]
+    leggi = lambda: [i["status"] for i in yt.videos().list(part="status", id=vid).execute().get("items", [])]
+    if leggi():  # vuoto = gia' cancellato a mano
+        yt.videos().update(part="status", body={"id": vid, "status": {"privacyStatus": "private", "selfDeclaredMadeForKids": False}}).execute()
+        if any(st["privacyStatus"] != "private" or st.get("publishAt") for st in leggi()):
+            raise RuntimeError(f"{vid} risulta ancora programmato")
+    lista = storico()
+    voce = next(v for v in lista if v["video"] == chiave)
+    voce.update(privacy="private", esce=None, sostituito=nuovo)
+    STORICO.write_text(json.dumps(lista, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    print(f"Fermato su YouTube: {vid}")
+    if voce.get("tiktok") not in (None, "errore"):
+        tiktok.togli(voce["tiktok"])
+        print("Tolto da TikTok il post in attesa")
+
+
 def pubblica(yt, s: dict, cfg: dict) -> None:
     # il video e' la chiave: lo stesso file non parte mai due volte
     if any(v["video"] == s.get("video") for v in storico()):
         print(f"GIA' CARICATO: {s['video']}, salto")
         return
     ora = controlla(s, cfg)
+    if s.get("sostituisce"):
+        in_attesa(s["sostituisce"])
     video = scarica(s["video"], LAVORO)
     jpg = copertina_jpg(scarica(s["copertina"], LAVORO)) if s.get("copertina") else None
     req = yt.videos().insert(part="snippet,status", body=corpo(s, cfg, ora),
@@ -155,6 +184,9 @@ def pubblica(yt, s: dict, cfg: dict) -> None:
     DATA.mkdir(exist_ok=True)
     STORICO.write_text(json.dumps(lista, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")  # subito, prima della copertina
     print(f"Caricato: https://youtu.be/{r['id']}")
+    if s.get("sostituisce"):
+        ferma(yt, s["sostituisce"], s["video"])
+        lista = [voce if v["video"] == voce["video"] else v for v in storico()]
     if jpg:
         voce["copertina"] = metti_copertina(yt, r["id"], jpg)
     # TikTok solo per i video pubblici: li' una prova privata uscirebbe davvero
