@@ -16,6 +16,9 @@ Kit ed esempio: Motore-3D `kuya/toon/` (leggi `LEGGIMI.md`). Tutto nel cloud, ni
 - **Fluido, 60 fotogrammi al secondo** (Gio 1/1 23:40: il video "sembra un po' a scatti"). `film.sh` e' gia' a 60; le pose usano il tempo diretto, mai arrotondato.
 - **Meno tagli rapidi, piu' dettagli** in quello che si vede, con qualche disegno 2D leggero sopra i luoghi (frecce, cerchi, raggi: `doodles` in `esempio-taxi/det.js`).
 - **Il video finisce come inizia** (Gio: "mi piace tantissimo"): sempre, l'ultimo fotogramma si attacca al primo.
+- **Due storie vere in un video** (Gio 2/1/2027, "Ok, ci sto"): la prima apre una domanda, la seconda risponde, poi si torna alla prima. Si usa quando le due storie sono davvero legate; se no una storia sola.
+- **Transizioni ricercate, legate alla storia** (buco della serratura, autobus che passa, onda che sale): `esempio-taxi/trans.js`, con disegni nuovi per ogni storia.
+- **Personaggi interi, appoggiati bene, con peso:** niente busti incollati, oggetti tenuti davvero in mano, molle e rimbalzi. Vedi le Lezioni nel `LEGGIMI.md`.
 - **Le prove chieste da Gio si mandano prima a lui** e escono solo col suo si'. I due video automatici del giorno escono da soli.
 - Due al giorno, fatti bene. Disegni curati, bella regia, mondi larghi e pieni di dettagli, storie che crescono.
 
@@ -25,7 +28,8 @@ Kit ed esempio: Motore-3D `kuya/toon/` (leggi `LEGGIMI.md`). Tutto nel cloud, ni
 
 Banca idee (da verificare prima di usarle): pompiere che accende un fuoco davanti a se', Mann Gulch 1949 (Wagner Dodge); donna pagata per sparare piselli alle finestre, Londra; palazzi di Chicago sollevati con la gente dentro; esercito di carri gonfiabili, 1944.
 
-## Il copione (45-65 secondi)
+## Il copione (45-65 secondi; con due storie fino a 105)
+Ogni frase porta alla successiva ("But what's in the box?"), con pause vere prima delle rivelazioni.
 1. Cosa assurda + pericolo (0-6 s), e il disastro si vede subito, poi riavvolto.
 2. Dettagli concreti, un numero, il problema che cresce.
 3. Il momento in cui va male, e la cosa assurda salva tutto.
@@ -44,7 +48,7 @@ Effetti su ogni gesto, musica scritta sulla storia (cambia quando cambia la scen
 `nuovo.sh`; idee, fonti, copione; voce e tempi; luoghi e personaggi nuovi (`extra.js`, `toon.js`); inquadrature (`s.js`); foglio di tutte le inquadrature e dei secondi 0, 0,5, 1, 2, 3, corretto finche' e' pulito; `film.sh` in sottofondo (circa 15 minuti per un minuto di video); intanto musica, effetti e copertina; controllo; pubblicazione.
 
 ## Controllo (Gio potrebbe non vederlo prima: e' tuo)
-`foglio.jpg` guardato tutto (facce coperte, scritte tagliate, oggetti davanti, scene ferme), `sentito.txt` uguale al copione, fotogrammi giusti, circa -14,5 LUFS, fatti uguali alle fonti. Con un errore non esce.
+`foglio.jpg` guardato tutto (facce coperte, scritte tagliate, oggetti davanti, scene ferme, personaggi tagliati o sospesi) e `mom.sh` sui gesti e sulle transizioni, `sentito.txt` uguale al copione, fotogrammi giusti, circa -14,5 LUFS, fatti uguali alle fonti. Con un errore non esce.
 
 ## Titolo, descrizione, copertina
 Titolo max 60 caratteri, la cosa assurda ("He Was Paid to Sit on a Chair With One Leg"). Descrizione: due righe di aggancio, la storia vera in breve, "Animated, with an AI voice. Original music.", fonti, massimo 5 hashtag. Copertina (`foto -1`): il personaggio nel momento peggiore, 4-6 parole enormi.
