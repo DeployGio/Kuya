@@ -7,7 +7,7 @@ description: Fa uno short di Kuya nello stile unico dall'1/1/2027, cartone 3D co
 
 Gio 1/1/2027, dopo la prova della sedia: "da oggi in poi facciamo solo video cosi'". Carta, ombre e videogioco non si fanno piu'.
 "Mi piace perche' dici prima: questo signore deve... c'e' subito qualcosa che fa mantenere l'attenzione, perche' dici se si muove esplode, e poi spieghi la storia. Se li fai sempre tutti cosi' e poi con una bella regia, i disegni fatti cosi' bene..."
-Kit ed esempio: Motore-3D `kuya/toon/` (leggi `LEGGIMI.md`). Tutto nel cloud, niente PC di Gio, zero spesa.
+Kit ed esempio: Motore-3D `kuya/toon/` (leggi `LEGGIMI.md`; modello da seguire: `esempio-fulmine`). Tutto nel cloud, niente PC di Gio, zero spesa.
 
 ## Regole di Gio
 - **Solo fatti veri.** Ogni fatto da una fonte seria letta davvero, i fatti centrali da due. Leggende e numeri dubbi si tolgono o si cambia storia.
@@ -16,8 +16,10 @@ Kit ed esempio: Motore-3D `kuya/toon/` (leggi `LEGGIMI.md`). Tutto nel cloud, ni
 - **Fluido, 60 fotogrammi al secondo** (Gio 1/1 23:40: il video "sembra un po' a scatti"). `film.sh` e' gia' a 60; le pose usano il tempo diretto, mai arrotondato.
 - **Meno tagli rapidi, piu' dettagli** in quello che si vede, con qualche disegno 2D leggero sopra i luoghi (frecce, cerchi, raggi: `doodles` in `esempio-taxi/det.js`).
 - **Il video finisce come inizia** (Gio: "mi piace tantissimo"): sempre, l'ultimo fotogramma si attacca al primo.
-- **Due storie vere in un video** (Gio 2/1/2027, "Ok, ci sto"): la prima apre una domanda, la seconda risponde, poi si torna alla prima. Si usa quando le due storie sono davvero legate; se no una storia sola.
-- **Transizioni ricercate, legate alla storia** (buco della serratura, autobus che passa, onda che sale): `esempio-taxi/trans.js`, con disegni nuovi per ogni storia.
+- **Due cose in una** (Gio 2/1/2027): un secondo fatto vero che SPIEGA il primo (lo sgabello coi piedi di vetro dentro la storia del fulmine). Se non lo spiega, una cosa sola.
+- **Passaggi fatti coi movimenti di camera** (Gio 2/1/2027 01:13, al posto delle transizioni disegnate): la camera entra in una finestra, in un occhio, in un buco, scende sottoterra, si gira di lato, si allontana, e si e' gia' nella scena dopo. Codice: `esempio-fulmine/s.js` (`thru out r l u d`). Taglio secco solo sui colpi.
+- **Si deve capire al primo ascolto** (Gio 2/1/2027, sul taxi: "lo conosco l'inglese e non lo capisco proprio"): UN protagonista, UNA domanda, ogni frase legata alla prima con so/but/then, parole da bambino, niente nomi, sigle e date nella voce, pochi luoghi.
+- **Prima l'assurdo, poi il perche'** (Gio 2/1/2027): si apre col momento incredibile ("Lightning hit this man seven times. And he survived every time."), poi la domanda ("So, why him?"), che si chiude solo alla fine.
 - **Personaggi interi, appoggiati bene, con peso:** niente busti incollati, oggetti tenuti davvero in mano, molle e rimbalzi. Vedi le Lezioni nel `LEGGIMI.md`.
 - **Le prove chieste da Gio si mandano prima a lui** e escono solo col suo si'. I due video automatici del giorno escono da soli.
 - Due al giorno, fatti bene. Disegni curati, bella regia, mondi larghi e pieni di dettagli, storie che crescono.
@@ -28,7 +30,7 @@ Kit ed esempio: Motore-3D `kuya/toon/` (leggi `LEGGIMI.md`). Tutto nel cloud, ni
 
 Banca idee (da verificare prima di usarle): pompiere che accende un fuoco davanti a se', Mann Gulch 1949 (Wagner Dodge); donna pagata per sparare piselli alle finestre, Londra; palazzi di Chicago sollevati con la gente dentro; esercito di carri gonfiabili, 1944.
 
-## Il copione (45-65 secondi; con due storie fino a 105)
+## Il copione (45-65 secondi; con due cose fino a 85)
 Ogni frase porta alla successiva ("But what's in the box?"), con pause vere prima delle rivelazioni.
 1. Cosa assurda + pericolo (0-6 s), e il disastro si vede subito, poi riavvolto.
 2. Dettagli concreti, un numero, il problema che cresce.
