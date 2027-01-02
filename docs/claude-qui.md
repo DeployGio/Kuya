@@ -6,6 +6,8 @@
 **Tutto automatico: esce da solo, senza aspettare il si' di Gio** (Gio 31/12 02:52: "fallo uscire di sicuro, voglio che e' automatizzato da tutti i canali"). Il video finito si manda comunque nella discussione Kuya. Se avanza tempo si migliorano le scene deboli e si tengono le versioni finche' non e' uscito.
 Una sessione per video: il tempo va quasi tutto nella scelta della storia e nei primi 3 secondi. Metodo di Mappamondo: poche regole, si guarda cosa va, idea originale, regia fatta apposta per la storia.
 
+> **DAL 3/1/2027: UN SOLO VIDEO AL GIORNO, alle 20:00** (Gio 2/1/2027 04:17), con piu' tempo e piu' cura per colori, dettagli e grafica. Si parte alle 11:37. Dove sotto si parla di due video o di altri orari, vale questa riga.
+>
 > **DAL 2/1/2027: DUE VIDEO AL GIORNO, UN SOLO STILE** (Gio 1/1 22:50-23:00). Escono alle **14:00 e alle 20:00** di Zurigo, fatti il giorno stesso, da soli. Questo blocco vince su tutto il resto di questa pagina.
 > - Skill **`video-toon`**, kit Motore-3D `kuya/toon/`: cartone 3D coi contorni neri, storie vere di chi fa una cosa che sembra folle e si scopre geniale. Personaggi e luoghi nuovi ogni volta.
 > - Carta, ombre, videogioco e storie in Blender (`video-carta`, `video-mosse`, `video-kuya`) si fanno solo se Gio le chiede.
