@@ -65,4 +65,7 @@ Titolo max 60 caratteri, la cosa assurda ("He Was Paid to Sit on a Chair With On
 - Medico che beve i batteri (Barry Marshall, 1984): prova di 20 secondi approvata, video intero da fare.
 
 ## Cosa ha funzionato
-(da riempire con i numeri)
+Letti il 2/1/2027 alle 9:20 (i video vecchi, altri stili, facevano 800-1.400 views):
+- Sedia con una gamba sola (1/1 23:04): circa 1.100 views in 10 ore, 830 gia' nelle prime 2. Si e' fermata presto.
+- Nave travestita da isola (1/1 23:34): circa 1.100 views e 28 mi piace in 10 ore.
+Lo stile toon da solo non basta: stesse views di prima. Da confrontare con i primi due a grafica cinema (mucca, Torre di Pisa, 2/1).
